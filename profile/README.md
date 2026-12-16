@@ -15,6 +15,15 @@
 
 [**Open trentorch.com**](https://trentorch.com) &nbsp;·&nbsp; [Quickstart](#quickstart) &nbsp;·&nbsp; [Curriculum](#curriculum) &nbsp;·&nbsp; [Contributing](#contributing) &nbsp;·&nbsp; [FAQ](#faq)
 
+<table>
+  <tr>
+    <td align="center" width="170"><b><!-- question-count -->2197<!-- /question-count --></b><br /><sub>coding problems</sub></td>
+    <td align="center" width="170"><b>12</b><br /><sub>topic areas</sub></td>
+    <td align="center" width="170"><b>20</b><br /><sub>CLI modules</sub></td>
+    <td align="center" width="170"><b>0</b><br /><sub><code>import torch</code> needed</sub></td>
+  </tr>
+</table>
+
 <p>
   <img src="https://raw.githubusercontent.com/TrenTorch/TrenTorch/TrenTorch-Dev/.github/assets/screenshot-questions.png" width="49%" alt="The TrenTorch ML curriculum page: subjects, chapters and problem counts, with a track menu on the left" />
   <img src="https://raw.githubusercontent.com/TrenTorch/TrenTorch/TrenTorch-Dev/.github/assets/screenshot-ide.png" width="49%" alt="The TrenTorch in-browser editor: problem statement on the left, Python editor on the right, with Run and Submit buttons" />
@@ -27,6 +36,8 @@
 ## About
 
 Most people learn ML frameworks by importing them. TrenTorch goes the other way: every operation traces back to raw NumPy, the architecture matches what production frameworks use, and there is no `import torch` anywhere in the curriculum. You know what `loss.backward()` does because you wrote it.
+
+It is for people who already use PyTorch and want to know what happens underneath, and for people preparing for ML interviews who would rather solve real problems than reread notes. You need Python and some NumPy. You do not need a GPU.
 
 There are two ways in, and they cover the same ground:
 
@@ -224,9 +235,21 @@ flowchart TD
 
 ## Contributing
 
-Issues and pull requests are welcome. Start with the [contributing guide](https://github.com/TrenTorch/TrenTorch/blob/TrenTorch-Dev/TrenTorch_CLI/docs/CONTRIBUTING.md): open an issue first, and ask to be assigned before you start on it. CI has to be green and one review from someone other than the author is required to merge. The first-contribution bot greets you on your first PR. Code quality is tracked on [CodeFactor](https://www.codefactor.io/repository/github/trentorch/trentorch), where the repository is graded A+.
+Issues and pull requests are welcome. The full rules are in the [contributing guide](https://github.com/TrenTorch/TrenTorch/blob/TrenTorch-Dev/TrenTorch_CLI/docs/CONTRIBUTING.md). In short:
 
-Found a security problem? Do not open a public issue. Read [SECURITY.md](https://github.com/TrenTorch/TrenTorch/blob/TrenTorch-Dev/SECURITY.md).
+1. Pick an issue, or open one. Issues labelled [`good first issue`](https://github.com/TrenTorch/TrenTorch/labels/good%20first%20issue) are a good place to start.
+2. Ask to be assigned before you begin.
+3. Open a pull request. CI has to be green, and one review from someone other than the author is needed to merge.
+
+The first-contribution bot greets you on your first PR, and once it merges you appear in the contributors grid below.
+
+| Need | Where |
+|---|---|
+| Try the product | [trentorch.com](https://trentorch.com) |
+| Ask a question or share an idea | [Discussions](https://github.com/TrenTorch/TrenTorch/discussions) |
+| Report a bug | [Issues](https://github.com/TrenTorch/TrenTorch/issues) |
+| Report a security problem | [SECURITY.md](https://github.com/TrenTorch/TrenTorch/blob/TrenTorch-Dev/SECURITY.md). Do not open a public issue. |
+| Get in touch | [trentorch.com/contact](https://trentorch.com/contact) |
 
 ---
 
@@ -246,7 +269,7 @@ The maintainers, code owners first and then most active first (PRs plus issues).
         <br />
         <sub>Catches bugs, builds solutions &amp; ships fast</sub>
         <br />
-        <sub>Issues: 14 &middot; PRs: 88</sub>
+        <sub>Issues: 14 &middot; PRs: 90</sub>
         <br />
         &nbsp;
       </td>
@@ -393,7 +416,7 @@ Everyone else who has had a PR merged, most active first (PRs plus issues), or i
         <br />
         <b>AYUSH-RAJ-1</b>
         <br />
-        <sub>Spots bugs, fixes them & contributes</sub>
+        <sub>Spots bugs, fixes them &amp; contributes</sub>
         <br />
         <sub>Issues: 1 &middot; PRs: 1</sub>
       </td>
@@ -406,7 +429,7 @@ Everyone else who has had a PR merged, most active first (PRs plus issues), or i
         <br />
         <b>c2-07</b>
         <br />
-        <sub>Spots bugs, fixes them & contributes</sub>
+        <sub>Spots bugs, fixes them &amp; contributes</sub>
         <br />
         <sub>Issues: 1 &middot; PRs: 1</sub>
       </td>
